@@ -19,6 +19,7 @@ def deliver():
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(TEXT)
+    # 100 characters, inside this bounty's 120-character gate.
     os.chmod(path, 0o644)
 
 
